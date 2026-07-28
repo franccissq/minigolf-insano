@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\lenovo\Desktop\all\puro 10\Programacio\TERCERA\mini-golf-cpp\build-codex\CMakeFiles\199ab92e8ab85212ea8fb37a6c6d2328\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{A9061980-417B-3534-9A20-70ED38842851}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

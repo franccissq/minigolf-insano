@@ -1,0 +1,10 @@
+^C:\USERS\LENOVO\DESKTOP\ALL\PURO 10\PROGRAMACIO\TERCERA\MINI-GOLF-CPP\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/lenovo/Desktop/all/puro 10/Programacio/TERCERA/mini-golf-cpp" "-BC:/Users/lenovo/Desktop/all/puro 10/Programacio/TERCERA/mini-golf-cpp/build-codex" --check-stamp-file "C:/Users/lenovo/Desktop/all/puro 10/Programacio/TERCERA/mini-golf-cpp/build-codex/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

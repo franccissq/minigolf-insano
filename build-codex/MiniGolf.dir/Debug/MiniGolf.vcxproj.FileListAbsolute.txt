@@ -1,0 +1,8 @@
+C:\Users\lenovo\Desktop\all\puro 10\Programacio\TERCERA\mini-golf-cpp\build-codex\Debug\brotlidec.dll
+C:\Users\lenovo\Desktop\all\puro 10\Programacio\TERCERA\mini-golf-cpp\build-codex\Debug\brotlicommon.dll
+C:\Users\lenovo\Desktop\all\puro 10\Programacio\TERCERA\mini-golf-cpp\build-codex\MiniGolf.dir\Debug\MiniGolf.vcxproj.Up2Date
+C:\Users\lenovo\Desktop\all\puro 10\Programacio\TERCERA\mini-golf-cpp\build-codex\Debug\vorbis.dll
+C:\Users\lenovo\Desktop\all\puro 10\Programacio\TERCERA\mini-golf-cpp\build-codex\Debug\ogg.dll
+C:\Users\lenovo\Desktop\all\puro 10\Programacio\TERCERA\mini-golf-cpp\build-codex\Debug\vorbisfile.dll
+C:\Users\lenovo\Desktop\all\puro 10\Programacio\TERCERA\mini-golf-cpp\build-codex\Debug\vorbisenc.dll
+C:\Users\lenovo\Desktop\all\puro 10\Programacio\TERCERA\mini-golf-cpp\build-codex\Debug\FLAC.dll
